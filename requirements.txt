@@ -1,0 +1,9 @@
+Flask
+gunicorn
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+scikit-learn==1.7.2
+joblib==1.6.0
+Pillow==12.3.0
+numpy==2.2.6
